@@ -1,0 +1,11 @@
+{
+  "name": "台股資產 Beta × Die With Zero 退休試算",
+  "short_name": "DWZ Beta",
+  "description": "台股 ETF 與現金資產總額、總 Beta 計算、三方以上收盤價校對驗證，整合 Die With Zero 死前財產歸零 FIRE 計算機。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "lang": "zh-TW",
+  "orientation": "portrait-primary"
+}

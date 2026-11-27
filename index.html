@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>台股資產 Beta × Die with Zero 退休試算｜死前財產歸零計算機</title>
+  <meta name="description" content="支援電腦、iPhone 與 Android 手機的台股 ETF 與現金資產 Beta 試算工具，整合 5 大權威來源三方以上收盤價校對驗證，並無縫連動 Die With Zero 死前財產歸零 FIRE 計算機。" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body data-portfolio-view="table">
+
+  <!-- Sticky Top Navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#portfolio-section" class="brand">
+        <span class="brand-mark">DWZ</span>
+        <span>台股 Beta × Die With Zero</span>
+      </a>
+      <nav class="header-nav" aria-label="主導覽">
+        <a href="#portfolio-section" class="nav-pill active">1. 台股資產 &amp; CLEC</a>
+        <a href="#history-section" class="nav-pill">歷史回溯</a>
+        <a href="#dwz-section" class="nav-pill">2. Die with Zero</a>
+        <a href="#faq-section" class="nav-pill">常見問題</a>
+        <a href="./report.html" class="nav-pill">驗證報告</a>
+      </nav>
+      <div class="header-actions">
+        <button id="btn-theme-toggle" type="button" class="icon-btn" aria-label="切換深淺色主題">☾</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ====================================================================
+         PART 1: 台股股票 (ETF) 與現金資產總額 & 總 Beta 計算
+         ==================================================================== -->
+    <section id="portfolio-section" class="section-block stack-md" aria-labelledby="portfolio-heading">
+      <div>
+        <div class="hero-kicker">
+          <span class="hero-kicker-dot" aria-hidden="true"></span>
+          <span>台股 ETF &amp; 現金資產組合 · 多方報價校對</span>
+        </div>
+        <h1 id="portfolio-heading" class="hero-title">台股資產總額與總 Beta 計算機</h1>
+        <p class="hero-subtitle">
+          輸入台股股票（ETF）代號與股數或現金，自動帶入經三方以上權威來源校對的收盤／即時股價，即時計算資產總額、占比與投資組合加權 Beta，並自動連動下方 Die with Zero 淨資產。
+        </p>
+      </div>
+
+      <!-- Market & Multi-Source Verification Status Banner -->
+      <div class="status-bar" role="status" aria-live="polite">
+        <div class="status-left">
+          <span id="market-status-badge" class="status-badge verified">載入多方報價校對資料中…</span>
+          <span id="market-status-meta" class="status-meta">TWSE MIS · Yahoo Finance · Google Finance · 鉅亨網 · FinMind</span>
+        </div>
+        <div class="status-actions">
+          <button id="btn-refresh-prices" type="button" class="btn btn-sm">🔄 即時重新校對</button>
+          <button id="btn-open-audit" type="button" class="btn btn-sm">🔍 查看多方校對明細</button>
+        </div>
+      </div>
+
+      <!-- Summary KPI Grid -->
+      <div class="kpi-grid">
+        <div class="kpi-card kpi-highlight">
+          <span class="kpi-label">總資產總額 (TWD)</span>
+          <span id="kpi-total-value" class="kpi-value tabular-nums">$0</span>
+          <span id="kpi-total-sub" class="kpi-sub">自動帶入下方 Die with Zero</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">投資組合總 Beta</span>
+          <span id="kpi-total-beta" class="kpi-value tabular-nums">0.00</span>
+          <span id="kpi-beta-sub" class="kpi-sub">加權風險曝險</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">有效市場曝險總額</span>
+          <span id="kpi-exposure" class="kpi-value tabular-nums">$0</span>
+          <span id="kpi-exposure-sub" class="kpi-sub">總資產 × 總 Beta</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Beta=1 / Beta=2 / 現金比</span>
+          <span id="kpi-split-val" class="kpi-value-compact tabular-nums">0% / 0% / 0%</span>
+          <div class="alloc-bar" aria-hidden="true">
+            <div id="alloc-bar-b1" class="alloc-bar-b1" style="width: 0%"></div>
+            <div id="alloc-bar-b2" class="alloc-bar-b2" style="width: 0%"></div>
+            <div id="alloc-bar-cash" class="alloc-bar-cash" style="width: 0%"></div>
+            <div id="alloc-bar-other" class="alloc-bar-other" style="width: 0%"></div>
+          </div>
+          <div class="alloc-mini-legend">
+            <span><span class="alloc-dot" style="background: var(--indigo);"></span>β=1</span>
+            <span><span class="alloc-dot" style="background: #f97316;"></span>β=2</span>
+            <span><span class="alloc-dot" style="background: var(--gold);"></span>現金</span>
+            <span id="kpi-clec-mini-badge" class="status-meta">CLEC 檢核</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- James老師 CLEC Strategy Comparison Panel -->
+      <div class="clec-panel" aria-label="James老師 CLEC 策略比對">
+        <div class="clec-header">
+          <div class="clec-title-row">
+            <h2 class="clec-title">James 老師 CLEC 策略比對</h2>
+            <span id="clec-verdict-badge" class="status-badge verified">檢核中…</span>
+          </div>
+          <div class="view-toggle" role="group" aria-label="選擇 CLEC 參考配置">
+            <button id="btn-clec-433" type="button" class="active">經典 4-3-3 (β=1.0)</button>
+            <button id="btn-clec-703" type="button">穩健 7-0-3 (β=0.7)</button>
+          </div>
+        </div>
+
+        <div id="clec-rules-grid" class="clec-rules-grid"></div>
+
+        <div class="clec-delta-row">
+          <div id="clec-delta-summary" class="clec-delta-items"></div>
+          <span id="clec-preset-desc">40% 原型(β=1) + 30% 正2(β=2) + 30% 現金(β=0)</span>
+        </div>
+      </div>
+
+      <!-- Add Asset Card -->
+      <div class="card">
+        <form id="add-asset-form" class="add-form-grid" autocomplete="off">
+          <div class="field-group">
+            <label for="input-ticker" class="field-label">Ticker 代號（或輸入「現金」/ CASH）</label>
+            <input
+              id="input-ticker"
+              type="text"
+              class="text-input"
+              placeholder="輸入代號或中文名稱，如 0050、00631L、CASH"
+              aria-autocomplete="list"
+              aria-controls="ticker-autocomplete"
+            />
+            <div id="ticker-autocomplete" class="autocomplete-list" role="listbox"></div>
+          </div>
+
+          <div class="field-group">
+            <label id="label-shares" for="input-shares" class="field-label">股數（例：1000 = 1張）</label>
+            <input
+              id="input-shares"
+              type="number"
+              inputmode="decimal"
+              min="0"
+              step="any"
+              class="text-input tabular-nums"
+              placeholder="例如 1000"
+            />
+          </div>
+
+          <button type="submit" class="btn btn-gold">+ 新增資產</button>
+        </form>
+
+        <div class="quick-chips">
+          <span class="quick-chips-label">快速點選：</span>
+          <button type="button" class="chip-btn" data-quick-ticker="0050">0050 (β=1)</button>
+          <button type="button" class="chip-btn" data-quick-ticker="006208">006208 (β=1)</button>
+          <button type="button" class="chip-btn" data-quick-ticker="00662">00662 (β=1)</button>
+          <button type="button" class="chip-btn" data-quick-ticker="00631L">00631L (β=2)</button>
+          <button type="button" class="chip-btn" data-quick-ticker="00685L">00685L (β=2)</button>
+          <button type="button" class="chip-btn" data-quick-ticker="CASH">現金 CASH (β=0)</button>
+        </div>
+      </div>
+
+      <!-- Portfolio Table / Mobile Cards + Export/Import Toolbar -->
+      <div class="card">
+        <div class="portfolio-toolbar">
+          <div class="toolbar-group">
+            <button id="btn-export-json" type="button" class="btn btn-sm">⬇ 匯出 JSON</button>
+            <button id="btn-export-csv" type="button" class="btn btn-sm">⬇ 匯出 CSV</button>
+            <button id="btn-import-file" type="button" class="btn btn-sm">⬆ 匯入檔案</button>
+            <input
+              id="file-import-input"
+              type="file"
+              accept=".json,.csv,.txt,application/json,text/csv,text/plain"
+              class="hidden"
+            />
+            <button id="btn-mobile-backup" type="button" class="btn btn-sm">📱 分享 / 貼上備份</button>
+          </div>
+          <div class="toolbar-group">
+            <div class="view-toggle" role="group" aria-label="切換顯示模式">
+              <button id="btn-view-table" type="button" class="active">表格</button>
+              <button id="btn-view-cards" type="button">卡片</button>
+            </div>
+            <button id="btn-load-sample" type="button" class="btn btn-sm">↺ 範例</button>
+            <button id="btn-clear-all" type="button" class="btn btn-sm btn-danger-ghost">清空</button>
+          </div>
+        </div>
+
+        <!-- 7-Column Responsive Table -->
+        <div class="table-wrap">
+          <table class="asset-table" aria-label="台股與現金資產配置明細">
+            <thead>
+              <tr>
+                <th>Ticker</th>
+                <th>名稱</th>
+                <th class="num">股數</th>
+                <th class="num">現價</th>
+                <th class="num">台幣總額</th>
+                <th class="num">占比</th>
+                <th class="num">Beta</th>
+                <th class="num">操作</th>
+              </tr>
+            </thead>
+            <tbody id="portfolio-tbody"></tbody>
+            <tfoot id="portfolio-tfoot"></tfoot>
+          </table>
+        </div>
+
+        <!-- Mobile Card List View -->
+        <div id="portfolio-cards" class="mobile-cards"></div>
+
+        <!-- Empty State -->
+        <div id="portfolio-empty" class="empty-state hidden">
+          尚無資產紀錄。請於上方輸入 Ticker 與股數新增，或點擊「⬆ 匯入檔案」載入先前紀錄。
+        </div>
+
+        <div class="beta-rule-note">
+          <span><strong>Beta 規則：</strong></span>
+          <span>0050 / 006208 / 00662 = <strong>1</strong></span>
+          <span>00631L / 00685L = <strong>2</strong></span>
+          <span>現金 (CASH) = <strong>0</strong></span>
+          <span>總 Beta = Σ(占比 × Beta) ｜ 所有資料僅儲存於您的瀏覽器本機，零上傳。</span>
+        </div>
+      </div>
+
+      <!-- Portfolio Historical Backtest Curve Card -->
+      <div id="history-section" class="section-block card" aria-labelledby="history-heading">
+        <div class="history-header">
+          <div>
+            <h2 id="history-heading" class="chart-title" style="font-size: 17px;">總資產「歷史回溯」曲線圖</h2>
+            <p class="chart-desc" style="margin-top: 4px;">
+              依目前輸入之持股股數與現金回溯每日收盤總市值（已還原拆股）。電腦滑鼠懸停或手機點選／滑動曲線即可檢視當日數值。
+            </p>
+          </div>
+          <div id="history-range-group" class="history-ranges" role="group" aria-label="歷史回溯區間">
+            <button type="button" class="range-btn" data-history-range="5D">5D</button>
+            <button type="button" class="range-btn" data-history-range="1M">1M</button>
+            <button type="button" class="range-btn" data-history-range="3M">3M</button>
+            <button type="button" class="range-btn" data-history-range="6M">6M</button>
+            <button type="button" class="range-btn" data-history-range="YTD">YTD</button>
+            <button type="button" class="range-btn active" data-history-range="1Y">1Y</button>
+            <button type="button" class="range-btn" data-history-range="3Y">3Y</button>
+            <button type="button" class="range-btn" data-history-range="5Y">5Y</button>
+            <button type="button" class="range-btn" data-history-range="10Y">10Y</button>
+          </div>
+        </div>
+
+        <!-- Interval Gain/Loss & Return Summary -->
+        <div class="history-stats-grid">
+          <div class="hstat-box">
+            <span class="hstat-label">區間漲跌額度 (TWD)</span>
+            <span id="hist-change-twd" class="hstat-val tabular-nums">—</span>
+            <span id="hist-period-span" class="hstat-sub">載入歷史資料中…</span>
+          </div>
+          <div class="hstat-box">
+            <span class="hstat-label">區間總回報率</span>
+            <span id="hist-return-pct" class="hstat-val tabular-nums">—</span>
+            <span id="hist-cagr-sub" class="hstat-sub">累積報酬率</span>
+          </div>
+          <div class="hstat-box">
+            <span class="hstat-label">期初 → 期末總資產</span>
+            <span id="hist-start-end" class="hstat-val tabular-nums" style="font-size: 15px;">—</span>
+            <span id="hist-high-low" class="hstat-sub">區間低點 / 高點</span>
+          </div>
+          <div class="hstat-box">
+            <span class="hstat-label">區間最大回撤 (MDD)</span>
+            <span id="hist-mdd" class="hstat-val tabular-nums">—</span>
+            <span class="hstat-sub">CLEC 壓力測試參考</span>
+          </div>
+        </div>
+
+        <!-- Interactive Day Inspector Bar (Desktop Hover + Mobile Tap/Drag) -->
+        <div id="history-inspector" class="history-inspector" aria-live="polite">
+          <div class="inspector-main">
+            <span id="insp-date" class="inspector-date">—</span>
+            <span id="insp-value" class="inspector-val tabular-nums">$0</span>
+            <span id="insp-delta" class="inspector-delta tabular-nums"></span>
+            <span id="insp-day-delta" class="status-meta tabular-nums"></span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span id="insp-mode-hint" class="status-meta">👆 滑鼠移動或手機點選曲線看當日數值</span>
+            <button id="btn-unpin-history" type="button" class="btn btn-sm hidden">取消鎖定</button>
+          </div>
+          <div id="insp-breakdown" class="inspector-breakdown tabular-nums"></div>
+        </div>
+
+        <div class="history-canvas-wrap">
+          <canvas id="history-chart-canvas" aria-label="總資產歷史回溯走勢圖"></canvas>
+        </div>
+
+        <p id="history-footnote" class="history-footnote">
+          ※ 回溯曲線以目前持有股數乘以每日還原拆股收盤價並加上現金計算（靜態持股假設，不含盤中配息再投入與中途加減碼）。
+        </p>
+      </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- ====================================================================
+         PART 2: 完全複製 https://www.alphalab.site/fire Die with Zero Calculator
+         ==================================================================== -->
+    <section id="dwz-section" class="section-block stack-md" aria-labelledby="dwz-heading">
+      <div>
+        <div class="hero-kicker">
+          <span class="hero-kicker-dot" aria-hidden="true"></span>
+          <span>財富自由 · FIRE 計算器</span>
+        </div>
+        <h2 id="dwz-heading" class="hero-title">Die with Zero Calculator ｜ 別把你的錢留到死</h2>
+        <p class="hero-subtitle">
+          用最簡單的方式，看看你的錢能不能陪你到最後一天，以及——你可能留下了多少沒花到的錢。
+        </p>
+      </div>
+
+      <!-- 3-Column Input Card (Exact AlphaLab Replica) -->
+      <div class="card">
+        <div class="fire-inputs-grid">
+
+          <!-- Column 1: 關於你 -->
+          <div class="fire-col-1">
+            <h3 class="step-heading">
+              <span class="step-badge">1</span>
+              <span>關於你</span>
+            </h3>
+
+            <div style="margin-bottom: 20px;">
+              <span class="field-label">你目前的狀態</span>
+              <div class="segmented-group" role="radiogroup" aria-label="你目前的狀態">
+                <button id="btn-status-working" type="button" role="radio" aria-checked="true" class="segmented-btn">
+                  還在工作
+                </button>
+                <button id="btn-status-retired" type="button" role="radio" aria-checked="false" class="segmented-btn">
+                  已經退休
+                </button>
+              </div>
+            </div>
+
+            <div class="fire-field-stack">
+              <div>
+                <div class="slider-header">
+                  <label for="fire-age-num" class="slider-label">你現在幾歲？</label>
+                  <div class="slider-input-wrap">
+                    <input id="fire-age-num" type="number" inputmode="numeric" min="16" max="100" step="1" value="30" class="slider-num-input tabular-nums" />
+                    <span class="slider-suffix">歲</span>
+                  </div>
+                </div>
+                <input id="fire-age-range" type="range" min="16" max="100" step="1" value="30" class="gold-range" aria-label="你現在幾歲滑桿" />
+              </div>
+
+              <div id="wrap-retire-age">
+                <div class="slider-header">
+                  <label for="fire-retire-num" class="slider-label">你想幾歲退休？</label>
+                  <div class="slider-input-wrap">
+                    <input id="fire-retire-num" type="number" inputmode="numeric" min="30" max="100" step="1" value="65" class="slider-num-input tabular-nums" />
+                    <span class="slider-suffix">歲</span>
+                  </div>
+                </div>
+                <input id="fire-retire-range" type="range" min="30" max="100" step="1" value="65" class="gold-range" aria-label="你想幾歲退休滑桿" />
+              </div>
+
+              <div>
+                <div class="slider-header">
+                  <label for="fire-life-num" class="slider-label">
+                    你預計活到幾歲？
+                    <span class="tip-wrap">
+                      <button type="button" class="tip-trigger" aria-label="預期壽命說明">i</button>
+                      <span role="tooltip" class="tip-bubble">依台灣內政部簡易生命表估算，並偏向較長壽的一側做保守規劃。可依個人健康與家族病史調整。</span>
+                    </span>
+                  </label>
+                  <div class="slider-input-wrap">
+                    <input id="fire-life-num" type="number" inputmode="numeric" min="50" max="110" step="1" value="84" class="slider-num-input tabular-nums" />
+                    <span class="slider-suffix">歲</span>
+                  </div>
+                </div>
+                <input id="fire-life-range" type="range" min="50" max="110" step="1" value="84" class="gold-range" aria-label="預計活到幾歲滑桿" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: 資產與收支 -->
+          <div class="fire-col-2">
+            <h3 class="step-heading">
+              <span class="step-badge">2</span>
+              <span>資產與收支</span>
+            </h3>
+
+            <div class="fire-field-stack">
+              <div>
+                <div class="currency-label-row">
+                  <label for="fire-net-worth" class="currency-label">你的淨資產</label>
+                  <button id="networth-sync-pill" type="button" class="sync-pill synced">🔗 已自動帶入總資產</button>
+                </div>
+                <span class="currency-hint">包含投資帳戶、加密貨幣、現金、債券、房產淨值。（預設自動由上方總資產帶入，可直接手動修改）</span>
+                <div class="currency-box">
+                  <span class="currency-affix prefix">$</span>
+                  <input id="fire-net-worth" type="text" inputmode="numeric" value="1,000,000" placeholder="0" class="currency-input tabular-nums" />
+                </div>
+              </div>
+
+              <div id="wrap-monthly-savings">
+                <label for="fire-monthly-savings" class="currency-label">每個月能存（投資）多少？</label>
+                <span class="currency-hint">平均每月投入投資或儲蓄的金額。</span>
+                <div class="currency-box">
+                  <span class="currency-affix prefix">$</span>
+                  <input id="fire-monthly-savings" type="text" inputmode="numeric" value="20,000" placeholder="0" class="currency-input tabular-nums" />
+                  <span class="currency-affix suffix">/ 月</span>
+                </div>
+              </div>
+
+              <div>
+                <label for="fire-monthly-expenses" class="currency-label">每個月開銷多少？</label>
+                <span class="currency-hint">我們假設退休後維持同樣的生活水準。</span>
+                <div class="currency-box">
+                  <span class="currency-affix prefix">$</span>
+                  <input id="fire-monthly-expenses" type="text" inputmode="numeric" value="40,000" placeholder="0" class="currency-input tabular-nums" />
+                  <span class="currency-affix suffix">/ 月</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 3: 進階假設 -->
+          <div class="fire-col-3">
+            <h3 class="step-heading">
+              <span class="step-badge">3</span>
+              <span>進階假設</span>
+            </h3>
+
+            <div class="fire-field-stack">
+              <div>
+                <div class="slider-header">
+                  <label for="fire-return-num" class="slider-label">
+                    投資報酬率
+                    <span class="tip-wrap">
+                      <button type="button" class="tip-trigger" aria-label="投資報酬率說明">i</button>
+                      <span role="tooltip" class="tip-bubble">投資組合的長期年化報酬（未扣通膨）。分散配置的股債組合，歷史上約落在 6–8%。</span>
+                    </span>
+                  </label>
+                  <div class="slider-input-wrap">
+                    <input id="fire-return-num" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="7" class="slider-num-input tabular-nums" />
+                    <span class="slider-suffix">% / 年</span>
+                  </div>
+                </div>
+                <input id="fire-return-range" type="range" min="0" max="15" step="0.1" value="7" class="gold-range" aria-label="投資報酬率滑桿" />
+              </div>
+
+              <div>
+                <div class="slider-header">
+                  <label for="fire-inflation-num" class="slider-label">
+                    通貨膨脹率
+                    <span class="tip-wrap">
+                      <button type="button" class="tip-trigger" aria-label="通貨膨脹率說明">i</button>
+                      <span role="tooltip" class="tip-bubble">物價每年上漲的幅度。台灣長期平均約 1–2%，美國長期約 3%。保守規劃可抓高一點。</span>
+                    </span>
+                  </label>
+                  <div class="slider-input-wrap">
+                    <input id="fire-inflation-num" type="number" inputmode="decimal" min="0" max="10" step="0.1" value="3" class="slider-num-input tabular-nums" />
+                    <span class="slider-suffix">% / 年</span>
+                  </div>
+                </div>
+                <input id="fire-inflation-range" type="range" min="0" max="10" step="0.1" value="3" class="gold-range" aria-label="通貨膨脹率滑桿" />
+              </div>
+
+              <p class="fire-helper-note">
+                所有預估都以<strong>今天的幣值</strong>呈現，所以數字反映的是你的錢實際買得到的東西。
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Net Worth Over Time Chart Card (Exact AlphaLab Replica) -->
+      <div class="card">
+        <div class="chart-header">
+          <div>
+            <p class="chart-title">你的淨值隨時間變化</p>
+            <div class="chart-sub-row">
+              <p id="chart-mode-desc" class="chart-desc">以今天的幣值顯示，已調整通膨。</p>
+              <div class="mode-pills" role="group" aria-label="幣值顯示模式">
+                <button id="btn-mode-real" type="button" class="mode-pill-btn active">今天幣值</button>
+                <button id="btn-mode-nominal" type="button" class="mode-pill-btn">未來幣值</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="chart-legend">
+            <span class="legend-item">
+              <span class="legend-swatch swatch-networth"></span>淨值
+            </span>
+            <span id="legend-retire" class="legend-item">
+              <span class="legend-swatch swatch-retire"></span>退休
+            </span>
+            <span id="legend-deplete" class="legend-item hidden">
+              <span class="legend-swatch swatch-deplete"></span>錢花光
+            </span>
+          </div>
+        </div>
+
+        <div class="chart-canvas-wrap">
+          <canvas id="fire-chart-canvas" aria-label="淨值隨年齡變化曲線圖"></canvas>
+        </div>
+      </div>
+
+      <!-- Dark Gradient Die With Zero Result Callout Banner (Exact AlphaLab Replica) -->
+      <section class="dwz-banner" aria-label="Die with Zero 試算核心結果">
+        <div class="dwz-glow" aria-hidden="true"></div>
+        <div class="dwz-banner-inner">
+
+          <div class="dwz-panel">
+            <p class="dwz-kicker">你的 Die with Zero 退休數字</p>
+            <p id="dwz-number-val" class="dwz-big-num tabular-nums">$10,780,518</p>
+            <p class="dwz-desc">
+              有這樣的資產，你就可以今天退休，到 <span id="dwz-life-age-1">84</span> 歲時剛好花完。
+            </p>
+            <button id="btn-apply-dwz" type="button" class="dwz-cta-gold">套用到我的試算</button>
+          </div>
+
+          <div class="dwz-or-mobile" aria-hidden="true"><span></span>或<span></span></div>
+          <div class="dwz-or-desktop" aria-hidden="true"><span></span>或<span></span></div>
+
+          <div class="dwz-panel">
+            <p class="dwz-kicker">以你現在的資產，每月最多可以花</p>
+            <p id="dwz-max-spend-val" class="dwz-big-num tabular-nums">$132,324</p>
+            <p class="dwz-desc">
+              維持目前資產，到 <span id="dwz-life-age-2">84</span> 歲時剛好花完的最高月開銷。
+            </p>
+            <button id="btn-apply-spend" type="button" class="dwz-cta-outline">套用此開銷</button>
+          </div>
+
+        </div>
+      </section>
+
+      <p class="disclaimer">
+        以上預估僅供參考，依你輸入的假設逐年推估，並非投資理財建議。靈感來自 Bill Perkins 的《Die With Zero》（中文版《別把你的錢留到死》），並完整致敬 AlphaLab FIRE 試算器互動設計。
+      </p>
+    </section>
+
+    <!-- FAQ Section (Exact AlphaLab Questions) -->
+    <section id="faq-section" class="section-block faq-section" aria-labelledby="faq-heading">
+      <div class="hero-kicker">
+        <span class="hero-kicker-dot" aria-hidden="true"></span>
+        <span>FAQ</span>
+      </div>
+      <h2 id="faq-heading" class="hero-title" style="font-size: 24px;">常見問題</h2>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>什麼是「Die With Zero（死前財產歸零）」？</summary>
+          <div class="faq-answer">
+            這是 Bill Perkins 在《Die With Zero》（中文版《別把你的錢留到死》）提出的觀念：人生的目標不是留下最多的錢，而是把賺到的錢盡量轉換成體驗，理想上在離世時剛好花完。這個試算就是幫你估算「剛好歸零」需要多少錢、又能花多少。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>FIRE 退休數字是怎麼算出來的？</summary>
+          <div class="faq-answer">
+            我們假設你今天就退休、之後不再有工作收入，以目前的花費水準逐年提領，並讓資產在預期壽命那一年剛好歸零，回推今天需要的本金。計算時刻意不計入勞保或年金，讓這個數字反映純粹靠自己準備的資源；所有金額都換算成今天的幣值。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>預設的報酬率與通膨是怎麼來的？</summary>
+          <div class="faq-answer">
+            預設投資報酬率 7%，對應長期分散配置的全球股市；通貨膨脹預設 3%，偏保守一點（接近美國長期平均，台灣長期約 1–2%），讓退休規劃留些緩衝。預期壽命則參考台灣內政部簡易生命表並略偏保守。這些都能在「進階假設」裡自行調整。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>台股股價是如何進行三方以上校對驗證的？</summary>
+          <div class="faq-answer">
+            本工具透過台灣證券交易所 TWSE MIS、Yahoo Finance、Google Finance、鉅亨網 Cnyes、FinMind 及 TWSE/TPEx 官方盤後 OpenAPI 進行交叉比對。收盤後自動對齊最新交易日，要求 3 方以上來源價差 ≤ 0.5% 並以中位數為基準；若逢台股盤中（09:00–13:30），則自動標示為即時波動並以最即時之權威報價為基準。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>投資組合總 Beta 如何計算？</summary>
+          <div class="faq-answer">
+            總 Beta 採資產市值加權平均計算：<code>總 Beta = Σ(各項資產占比 × 各項資產 Beta)</code>。預設規則為 0050 / 006208 / 00662 的 Beta = 1、00631L / 00685L（正2槓桿）的 Beta = 2、現金（CASH）的 Beta = 0。例如 50% 00631L（Beta 2）搭配 50% 現金（Beta 0），整體總 Beta 即為 1.00。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>這個工具需要付費或註冊嗎？資料會被上傳嗎？</summary>
+          <div class="faq-answer">
+            完全免費，也不需要註冊或登入。所有資產計算、JSON/CSV 匯出匯入與 Die With Zero 模擬皆在你的瀏覽器本機完成，絕不上傳或儲存你的任何個人財務數字。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>4% 法則和 Die With Zero 試算有什麼不同？</summary>
+          <div class="faq-answer">
+            4% 法則假設你每年只花投資組合的約 4%、本金幾乎不動，目標是「錢一輩子花不完」；Die With Zero 則允許你逐年動用本金，目標是「剛好在預期壽命花完」。在相同的支出水準下，Die With Zero 所需的退休金通常會比 4% 法則來得低。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>結果可以當成理財建議嗎？</summary>
+          <div class="faq-answer">
+            不行。這是一個簡化的試算工具，用來幫你建立直覺與方向，所有結果都是根據你輸入的假設推估，並非投資、稅務或理財建議。重大決定前，建議諮詢專業人士。
+          </div>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p style="margin: 0 0 6px;">
+      台股資產 Beta × Die with Zero 退休試算 ｜ 適用 GitHub Pages 靜態部屬 · 電腦 / iPhone / Android 響應式介面
+    </p>
+    <p style="margin: 0;">
+      <a href="./report.html">查看 AI 六層驗證報告 (HTML)</a> ·
+      <a href="./REPORT.md">Markdown 報告</a> ·
+      <a href="./PROMPT.md">Prompt 紀錄</a>
+    </p>
+  </footer>
+
+  <!-- Reusable Bottom-Sheet / Dialog Modal -->
+  <div id="app-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title" class="modal-title">明細</h3>
+        <button id="modal-close-btn" type="button" class="btn btn-sm" aria-label="關閉視窗">✕ 關閉</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Local Vendored Chart.js & App Scripts (Zero External CDN Failure Risk) -->
+  <script src="./js/vendor/chart.umd.min.js"></script>
+  <script src="./js/fire-engine.js"></script>
+  <script src="./js/portfolio-engine.js"></script>
+  <script src="./js/history-engine.js"></script>
+  <script src="./js/price-service.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
