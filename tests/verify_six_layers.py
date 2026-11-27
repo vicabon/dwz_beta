@@ -215,7 +215,7 @@ def run_layer_1_formal() -> dict[str, Any]:
         "detail": f"全部 {len(required_files)} 項核心、歷史資料與報告檔案皆存在" if not missing else f"缺少: {missing}",
     })
 
-    # Rule A: PROMPT.md records all user prompts (Prompt #1 & Prompt #2)
+    # Rule A: PROMPT.md records all user prompts (Prompt #1 ~ #4)
     prompt_md = (ROOT / "PROMPT.md").read_text(encoding="utf-8")
     prompt_ok = all(
         k in prompt_md
@@ -226,10 +226,12 @@ def run_layer_1_formal() -> dict[str, Any]:
             "先不要git add/commit",
             "James老師CLEC",
             "5D 1M 3M 6M YTD 1Y 3Y 5Y 10Y",
+            "git push上https://github.com/vicabon/dwz_beta.git",
+            "預設頁面資產改成0050 006208 00662 00685L 與現金",
         ]
     )
     checks.append({
-        "name": "GEMINI.md 規則 A：PROMPT.md 完整收錄全部使用者 Prompt (#1 & #2)",
+        "name": "GEMINI.md 規則 A：PROMPT.md 完整收錄全部使用者 Prompt (#1～#4)",
         "passed": prompt_ok,
         "detail": f"PROMPT.md 長度 {len(prompt_md)} 字元",
     })
@@ -412,17 +414,19 @@ def run_layer_2_functional() -> dict[str, Any]:
     # Mixed portfolio with actual verified prices
     prices_data = json.loads((ROOT / "data" / "tw_stock_prices.json").read_text(encoding="utf-8"))["quotes"]
     sample_vals = [
-        ("0050", 5000, prices_data["0050"]["price"], 1.0),
-        ("00631L", 10000, prices_data["00631L"]["price"], 2.0),
-        ("CASH", 300000, 1.0, 0.0),
+        ("0050", 2000, prices_data["0050"]["price"], 1.0),
+        ("006208", 1000, prices_data["006208"]["price"], 1.0),
+        ("00662", 4000, prices_data["00662"]["price"], 1.0),
+        ("00685L", 44000, prices_data["00685L"]["price"], 2.0),
+        ("CASH", 370000, 1.0, 0.0),
     ]
     tot = sum(sh * pr for _, sh, pr, _ in sample_vals)
     weighted_beta = sum((sh * pr / tot) * b for _, sh, pr, b in sample_vals)
     weight_sum = sum((sh * pr / tot) * 100 for _, sh, pr, _ in sample_vals)
     checks.append({
-        "name": "投資組合總資產、占比加總 100% 與加權 Beta 計算驗證",
-        "passed": abs(w_beta - 1.0) < 1e-9 and abs(weight_sum - 100.0) < 1e-6 and 0.5 < weighted_beta < 1.5,
-        "detail": f"範例組合總資產=${tot:,.0f}, 占比合計={weight_sum:.2f}%, 總Beta={weighted_beta:.4f}",
+        "name": "預設資產組合 (0050/006208/00662/00685L/現金) 總資產、占比 100% 與加權 Beta 驗證",
+        "passed": abs(w_beta - 1.0) < 1e-9 and abs(weight_sum - 100.0) < 1e-6 and 0.90 <= weighted_beta <= 1.005,
+        "detail": f"預設組合總資產=${tot:,.0f}, 占比合計={weight_sum:.2f}%, 總Beta={weighted_beta:.4f}",
     })
 
     # 6. Multi-source reconciliation unit tests (closed aligned, stale excluded, intraday priority)
@@ -547,12 +551,15 @@ const pWarn = PE.calculatePortfolio([
 ], t => prices[t]);
 if (pWarn.clec.status !== "warn" || pWarn.clec.passedRules !== 0) throw new Error("Over-leveraged CLEC should warn");
 
-// C. Historical Backtest across ALL 9 timeframes (5D, 1M, 3M, 6M, YTD, 1Y, 3Y, 5Y, 10Y)
-const sampleP = PE.calculatePortfolio([
-  {{ticker:"0050", shares: 5000}},
-  {{ticker:"00631L", shares: 10000}},
-  {{ticker:"CASH", shares: 300000}}
-], t => prices[t]);
+// C. Verify DEFAULT_SAMPLE_ASSETS == [0050, 006208, 00662, 00685L, CASH] & CLEC 4-3-3 compliance + 9-range backtest
+const defTickers = PE.DEFAULT_SAMPLE_ASSETS.map(a => a.ticker);
+if (JSON.stringify(defTickers) !== JSON.stringify(["0050","006208","00662","00685L","CASH"])) {{
+  throw new Error("DEFAULT_SAMPLE_ASSETS mismatch: " + JSON.stringify(defTickers));
+}}
+const sampleP = PE.calculatePortfolio(PE.DEFAULT_SAMPLE_ASSETS, t => prices[t]);
+if (sampleP.clec.status !== "pass" || sampleP.clec.passedRules !== 4) {{
+  throw new Error("Default sample should satisfy CLEC 4-3-3: " + JSON.stringify(sampleP.clec));
+}}
 const rangeSummary = {{}};
 for (const r of ["5D","1M","3M","6M","YTD","1Y","3Y","5Y","10Y"]) {{
   const hRes = HE.computePortfolioHistory(sampleP.rows, hist, r);

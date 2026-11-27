@@ -102,17 +102,34 @@
       if (savedP) {
         const parsed = JSON.parse(savedP);
         if (Array.isArray(parsed)) {
-          holdings = parsed.map((item, idx) => ({
-            id: item.id || "h_" + Date.now() + "_" + idx,
-            ticker: PE.normalizeTicker(item.ticker),
-            shares: Number(item.shares) >= 0 ? Number(item.shares) : 0,
-            customPrice: item.customPrice != null ? Number(item.customPrice) : null,
-            customBeta: item.customBeta != null ? Number(item.customBeta) : null,
-          })).filter((h) => h.ticker);
+          // Auto-migrate untouched legacy default sample (0050/00631L/CASH) to current defaults
+          const isUntouchedLegacyDefault =
+            parsed.length === 3 &&
+            parsed[0] && parsed[0].id === "sample_0" && parsed[0].ticker === "0050" && Number(parsed[0].shares) === 5000 &&
+            parsed[1] && parsed[1].id === "sample_1" && parsed[1].ticker === "00631L" && Number(parsed[1].shares) === 10000 &&
+            parsed[2] && parsed[2].id === "sample_2" && parsed[2].ticker === "CASH" && Number(parsed[2].shares) === 300000;
+
+          if (isUntouchedLegacyDefault) {
+            holdings = PE.DEFAULT_SAMPLE_ASSETS.map((item, idx) => ({
+              id: "sample_v2_" + idx,
+              ticker: item.ticker,
+              shares: item.shares,
+              customPrice: null,
+              customBeta: null,
+            }));
+          } else {
+            holdings = parsed.map((item, idx) => ({
+              id: item.id || "h_" + Date.now() + "_" + idx,
+              ticker: PE.normalizeTicker(item.ticker),
+              shares: Number(item.shares) >= 0 ? Number(item.shares) : 0,
+              customPrice: item.customPrice != null ? Number(item.customPrice) : null,
+              customBeta: item.customBeta != null ? Number(item.customBeta) : null,
+            })).filter((h) => h.ticker);
+          }
         }
       } else {
         holdings = PE.DEFAULT_SAMPLE_ASSETS.map((item, idx) => ({
-          id: "sample_" + idx,
+          id: "sample_v2_" + idx,
           ticker: item.ticker,
           shares: item.shares,
           customPrice: null,
@@ -1480,7 +1497,7 @@
 
     $("btn-load-sample").addEventListener("click", () => {
       holdings = PE.DEFAULT_SAMPLE_ASSETS.map((item, idx) => ({
-        id: "sample_" + Date.now() + "_" + idx,
+        id: "sample_v2_" + Date.now() + "_" + idx,
         ticker: item.ticker,
         shares: item.shares,
         customPrice: null,
@@ -1488,7 +1505,7 @@
       }));
       fireState.syncNetWorthFromPortfolio = true;
       recalcAndRenderAll();
-      showToast("已載入範例配置（0050 + 00631L + 現金）");
+      showToast("已載入預設範例配置（0050 + 006208 + 00662 + 00685L + 現金）");
     });
 
     $("btn-clear-all").addEventListener("click", () => {

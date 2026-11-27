@@ -33,9 +33,11 @@
   const CASH_ALIASES = new Set(["CASH", "現金", "台幣", "TWD", "NTD", "新台幣"]);
 
   const DEFAULT_SAMPLE_ASSETS = Object.freeze([
-    { ticker: "0050", shares: 5000 },
-    { ticker: "00631L", shares: 10000 },
-    { ticker: "CASH", shares: 300000 },
+    { ticker: "0050", shares: 2000 },
+    { ticker: "006208", shares: 1000 },
+    { ticker: "00662", shares: 4000 },
+    { ticker: "00685L", shares: 44000 },
+    { ticker: "CASH", shares: 370000 },
   ]);
 
   function normalizeTicker(raw) {

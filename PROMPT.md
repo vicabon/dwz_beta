@@ -91,3 +91,27 @@ E. 等我的指令先不要git add/commit與push
 ```text
 git push上https://github.com/vicabon/dwz_beta.git
 ```
+
+---
+
+## Prompt #4 — 調整預設頁面資產組合
+
+- **時間**：2026-11-27 21:45 (UTC+8)
+- **規則依據**：`GEMINI.md`（規則 A～E，未指示推送前不執行 git add/commit/push）
+- **原文內容**：
+
+```text
+預設頁面資產改成0050 006208 00662 00685L 與現金
+```
+
+---
+
+## Prompt #5 — 提交並推送預設資產更新至 GitHub
+
+- **時間**：2026-11-27 21:48 (UTC+8)
+- **規則依據**：`GEMINI.md`（規則 A、D、E）
+- **原文內容**：
+
+```text
+git add、commit 並 push 至 GitHub
+```
