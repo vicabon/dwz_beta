@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-08T22:42:27+08:00",
-  "generatedAtDisplay": "2026-12-08 22:42:27 (UTC+8)",
-  "marketStatus": "closed",
-  "marketStatusLabel": "已收盤（三方以上收盤價校對驗證）",
-  "elapsedSeconds": 23.84,
+  "generatedAt": "2026-12-09T00:37:34+08:00",
+  "generatedAtDisplay": "2026-12-09 00:37:34 (UTC+8)",
+  "marketStatus": "pre_market",
+  "marketStatusLabel": "盤前（以前一交易日三方校對收盤價為基準）",
+  "elapsedSeconds": 12.17,
   "sourceList": [
     "TWSE MIS (台灣證券交易所)",
     "Yahoo Finance",
