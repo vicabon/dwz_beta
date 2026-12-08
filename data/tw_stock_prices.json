@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-08T20:14:45+08:00",
-  "generatedAtDisplay": "2026-12-08 20:14:45 (UTC+8)",
+  "generatedAt": "2026-12-08T22:42:27+08:00",
+  "generatedAtDisplay": "2026-12-08 22:42:27 (UTC+8)",
   "marketStatus": "closed",
   "marketStatusLabel": "已收盤（三方以上收盤價校對驗證）",
-  "elapsedSeconds": 15.79,
+  "elapsedSeconds": 23.84,
   "sourceList": [
     "TWSE MIS (台灣證券交易所)",
     "Yahoo Finance",
@@ -228,9 +228,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 4方收盤校對一致",
-        "alignedSourceCount": 4,
-        "totalSourceCount": 5,
+        "label": "✓ 5方收盤校對一致",
+        "alignedSourceCount": 5,
+        "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -247,6 +247,13 @@
           "price": 24.68,
           "date": "2026-12-08",
           "time": "13:30:01",
+          "aligned": true
+        },
+        "google": {
+          "name": "Google Finance",
+          "price": 24.68,
+          "date": "2026-12-08",
+          "time": "14:31:15",
           "aligned": true
         },
         "cnyes": {
