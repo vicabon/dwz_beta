@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-11T04:48:50+08:00",
-  "generatedAtDisplay": "2026-12-11 04:48:50 (UTC+8)",
+  "generatedAt": "2026-12-11T06:26:36+08:00",
+  "generatedAtDisplay": "2026-12-11 06:26:36 (UTC+8)",
   "marketStatus": "pre_market",
   "marketStatusLabel": "盤前（以前一交易日三方校對收盤價為基準）",
-  "elapsedSeconds": 33.62,
+  "elapsedSeconds": 13.53,
   "sourceList": [
     "TWSE MIS (台灣證券交易所)",
     "Yahoo Finance",
@@ -24,7 +24,7 @@
   "summary": {
     "featuredCount": 36,
     "multiSourceVerifiedCount": 36,
-    "catalogCount": 2373
+    "catalogCount": 2379
   },
   "quotes": {
     "0050": {
@@ -39,8 +39,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -83,10 +83,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 90.45,
-          "date": "2026-12-09",
+          "price": 91.1,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -102,8 +102,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -146,10 +146,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 203.1,
-          "date": "2026-12-09",
+          "price": 205.65,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -165,8 +165,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -209,10 +209,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 22.34,
-          "date": "2026-12-09",
+          "price": 22.53,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -228,8 +228,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -272,10 +272,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 24.15,
-          "date": "2026-12-09",
+          "price": 24.57,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -293,7 +293,7 @@
         "status": "verified",
         "label": "✓ 5方收盤校對一致",
         "alignedSourceCount": 5,
-        "totalSourceCount": 6,
+        "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -312,13 +312,6 @@
           "time": "13:30:01",
           "aligned": true
         },
-        "google": {
-          "name": "Google Finance",
-          "price": 8.01,
-          "date": "2026-12-10",
-          "time": "14:31:20",
-          "aligned": true
-        },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
           "price": 8.01,
@@ -335,10 +328,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 7.82,
-          "date": "2026-12-09",
+          "price": 8.01,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -354,9 +347,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 4方收盤校對一致",
-        "alignedSourceCount": 4,
-        "totalSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
+        "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -375,6 +368,13 @@
           "time": "13:30:01",
           "aligned": true
         },
+        "google": {
+          "name": "Google Finance",
+          "price": 208.6,
+          "date": "2026-12-10",
+          "time": "14:31:23",
+          "aligned": true
+        },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
           "price": 208.6,
@@ -391,10 +391,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 203.7,
-          "date": "2026-12-09",
+          "price": 208.6,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -410,8 +410,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -454,10 +454,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 153.1,
-          "date": "2026-12-09",
+          "price": 155.25,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -473,8 +473,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -517,10 +517,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 67.9,
-          "date": "2026-12-09",
+          "price": 69.4,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -538,7 +538,7 @@
         "status": "verified",
         "label": "✓ 5方收盤校對一致",
         "alignedSourceCount": 5,
-        "totalSourceCount": 6,
+        "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -557,13 +557,6 @@
           "time": "13:30:04",
           "aligned": true
         },
-        "google": {
-          "name": "Google Finance",
-          "price": 75.1,
-          "date": "2026-12-10",
-          "time": "14:31:16",
-          "aligned": true
-        },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
           "price": 75.1,
@@ -580,10 +573,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 75.0,
-          "date": "2026-12-09",
+          "price": 75.1,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -599,8 +592,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -643,10 +636,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 126.5,
-          "date": "2026-12-09",
+          "price": 128.1,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -664,7 +657,7 @@
         "status": "verified",
         "label": "✓ 5方收盤校對一致",
         "alignedSourceCount": 5,
-        "totalSourceCount": 6,
+        "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -683,13 +676,6 @@
           "time": "13:30:05",
           "aligned": true
         },
-        "google": {
-          "name": "Google Finance",
-          "price": 46.84,
-          "date": "2026-12-10",
-          "time": "14:31:20",
-          "aligned": true
-        },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
           "price": 46.84,
@@ -706,10 +692,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 46.25,
-          "date": "2026-12-09",
+          "price": 46.84,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -725,8 +711,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -769,10 +755,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 28.2,
-          "date": "2026-12-09",
+          "price": 28.45,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -788,8 +774,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -832,10 +818,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 27.13,
-          "date": "2026-12-09",
+          "price": 27.31,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -851,8 +837,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -895,10 +881,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 59.2,
-          "date": "2026-12-09",
+          "price": 59.9,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -914,8 +900,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -958,10 +944,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 22.93,
-          "date": "2026-12-09",
+          "price": 23.19,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -977,8 +963,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1021,10 +1007,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 76.75,
-          "date": "2026-12-09",
+          "price": 77.5,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1040,8 +1026,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1084,10 +1070,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 75.4,
-          "date": "2026-12-09",
+          "price": 76.4,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1103,8 +1089,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1147,10 +1133,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 39.79,
-          "date": "2026-12-09",
+          "price": 40.1,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1166,8 +1152,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1210,10 +1196,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 32.82,
-          "date": "2026-12-09",
+          "price": 33.25,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1229,8 +1215,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1273,10 +1259,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 32.63,
-          "date": "2026-12-09",
+          "price": 32.92,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1292,8 +1278,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1336,10 +1322,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 28.24,
-          "date": "2026-12-09",
+          "price": 28.51,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1357,7 +1343,7 @@
         "status": "verified",
         "label": "✓ 5方收盤校對一致",
         "alignedSourceCount": 5,
-        "totalSourceCount": 6,
+        "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -1376,13 +1362,6 @@
           "time": "13:30:08",
           "aligned": true
         },
-        "google": {
-          "name": "Google Finance",
-          "price": 29.48,
-          "date": "2026-12-10",
-          "time": "14:31:17",
-          "aligned": true
-        },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
           "price": 29.48,
@@ -1399,10 +1378,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 29.26,
-          "date": "2026-12-09",
+          "price": 29.48,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1418,8 +1397,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1462,10 +1441,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 11.18,
-          "date": "2026-12-09",
+          "price": 11.27,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1481,8 +1460,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1525,10 +1504,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 53.65,
-          "date": "2026-12-09",
+          "price": 54.75,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1712,8 +1691,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1756,10 +1735,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 11.38,
-          "date": "2026-12-09",
+          "price": 11.27,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1775,9 +1754,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 4方收盤校對一致",
-        "alignedSourceCount": 4,
-        "totalSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
+        "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -1796,6 +1775,13 @@
           "time": "13:30:04",
           "aligned": true
         },
+        "google": {
+          "name": "Google Finance",
+          "price": 2110.0,
+          "date": "2026-12-10",
+          "time": "14:33:31",
+          "aligned": true
+        },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
           "price": 2110.0,
@@ -1812,10 +1798,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 2120.0,
-          "date": "2026-12-09",
+          "price": 2110.0,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1831,8 +1817,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1875,10 +1861,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 215.5,
-          "date": "2026-12-09",
+          "price": 213.0,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1894,8 +1880,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1938,10 +1924,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 3605.0,
-          "date": "2026-12-09",
+          "price": 3795.0,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1957,8 +1943,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -2001,10 +1987,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 1040.0,
-          "date": "2026-12-09",
+          "price": 1045.0,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -2020,9 +2006,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 4方收盤校對一致",
-        "alignedSourceCount": 4,
-        "totalSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
+        "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -2041,6 +2027,13 @@
           "time": "13:30:16",
           "aligned": true
         },
+        "google": {
+          "name": "Google Finance",
+          "price": 123.0,
+          "date": "2026-12-10",
+          "time": "14:33:33",
+          "aligned": true
+        },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
           "price": 123.0,
@@ -2058,9 +2051,9 @@
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
           "price": 123.0,
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -2076,9 +2069,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 4方收盤校對一致",
-        "alignedSourceCount": 4,
-        "totalSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
+        "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -2097,6 +2090,13 @@
           "time": "13:30:12",
           "aligned": true
         },
+        "google": {
+          "name": "Google Finance",
+          "price": 95.6,
+          "date": "2026-12-10",
+          "time": "14:33:33",
+          "aligned": true
+        },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
           "price": 95.6,
@@ -2113,10 +2113,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 93.6,
-          "date": "2026-12-09",
+          "price": 95.6,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -2132,8 +2132,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -2176,10 +2176,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 60.4,
-          "date": "2026-12-09",
+          "price": 60.3,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -2195,8 +2195,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 6方收盤校對一致",
+        "alignedSourceCount": 6,
         "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -2239,10 +2239,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 167.0,
-          "date": "2026-12-09",
+          "price": 169.0,
+          "date": "2026-12-10",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     }
