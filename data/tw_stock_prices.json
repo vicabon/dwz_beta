@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-16T22:39:09+08:00",
-  "generatedAtDisplay": "2026-12-16 22:39:09 (UTC+8)",
+  "generatedAt": "2026-12-16T23:56:05+08:00",
+  "generatedAtDisplay": "2026-12-16 23:56:05 (UTC+8)",
   "marketStatus": "closed",
   "marketStatusLabel": "已收盤（三方以上收盤價校對驗證）",
-  "elapsedSeconds": 14.83,
+  "elapsedSeconds": 15.17,
   "sourceList": [
     "TWSE MIS (台灣證券交易所)",
     "Yahoo Finance",
@@ -270,9 +270,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
-        "totalSourceCount": 6,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
+        "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -289,13 +289,6 @@
           "price": 7.11,
           "date": "2026-12-16",
           "time": "13:30:01",
-          "aligned": true
-        },
-        "google": {
-          "name": "Google Finance",
-          "price": 7.11,
-          "date": "2026-12-16",
-          "time": "14:31:19",
           "aligned": true
         },
         "cnyes": {
@@ -333,9 +326,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
-        "totalSourceCount": 6,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
+        "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -352,13 +345,6 @@
           "price": 184.05,
           "date": "2026-12-16",
           "time": "13:30:01",
-          "aligned": true
-        },
-        "google": {
-          "name": "Google Finance",
-          "price": 184.05,
-          "date": "2026-12-16",
-          "time": "14:31:22",
           "aligned": true
         },
         "cnyes": {
@@ -396,9 +382,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 4方收盤校對一致",
-        "alignedSourceCount": 4,
-        "totalSourceCount": 5,
+        "label": "✓ 5方收盤校對一致",
+        "alignedSourceCount": 5,
+        "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -415,6 +401,13 @@
           "price": 148.6,
           "date": "2026-12-16",
           "time": "13:30:08",
+          "aligned": true
+        },
+        "google": {
+          "name": "Google Finance",
+          "price": 148.6,
+          "date": "2026-12-16",
+          "time": "14:31:17",
           "aligned": true
         },
         "cnyes": {
@@ -683,9 +676,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 4方收盤校對一致",
-        "alignedSourceCount": 4,
-        "totalSourceCount": 5,
+        "label": "✓ 5方收盤校對一致",
+        "alignedSourceCount": 5,
+        "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -702,6 +695,13 @@
           "price": 27.23,
           "date": "2026-12-16",
           "time": "13:30:03",
+          "aligned": true
+        },
+        "google": {
+          "name": "Google Finance",
+          "price": 27.23,
+          "date": "2026-12-16",
+          "time": "14:31:17",
           "aligned": true
         },
         "cnyes": {
@@ -907,9 +907,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 4方收盤校對一致",
-        "alignedSourceCount": 4,
-        "totalSourceCount": 5,
+        "label": "✓ 5方收盤校對一致",
+        "alignedSourceCount": 5,
+        "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -926,6 +926,13 @@
           "price": 73.65,
           "date": "2026-12-16",
           "time": "13:30:21",
+          "aligned": true
+        },
+        "google": {
+          "name": "Google Finance",
+          "price": 73.65,
+          "date": "2026-12-16",
+          "time": "14:31:14",
           "aligned": true
         },
         "cnyes": {
@@ -1075,9 +1082,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 4方收盤校對一致",
-        "alignedSourceCount": 4,
-        "totalSourceCount": 5,
+        "label": "✓ 5方收盤校對一致",
+        "alignedSourceCount": 5,
+        "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -1094,6 +1101,13 @@
           "price": 31.5,
           "date": "2026-12-16",
           "time": "13:30:06",
+          "aligned": true
+        },
+        "google": {
+          "name": "Google Finance",
+          "price": 31.5,
+          "date": "2026-12-16",
+          "time": "14:31:20",
           "aligned": true
         },
         "cnyes": {
@@ -1194,9 +1208,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
-        "totalSourceCount": 6,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
+        "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -1213,13 +1227,6 @@
           "price": 27.06,
           "date": "2026-12-16",
           "time": "13:30:12",
-          "aligned": true
-        },
-        "google": {
-          "name": "Google Finance",
-          "price": 27.06,
-          "date": "2026-12-16",
-          "time": "14:31:13",
           "aligned": true
         },
         "cnyes": {
@@ -1257,9 +1264,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 4方收盤校對一致",
-        "alignedSourceCount": 4,
-        "totalSourceCount": 5,
+        "label": "✓ 5方收盤校對一致",
+        "alignedSourceCount": 5,
+        "totalSourceCount": 6,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -1276,6 +1283,13 @@
           "price": 28.33,
           "date": "2026-12-16",
           "time": "13:30:07",
+          "aligned": true
+        },
+        "google": {
+          "name": "Google Finance",
+          "price": 28.33,
+          "date": "2026-12-16",
+          "time": "14:31:16",
           "aligned": true
         },
         "cnyes": {
@@ -1593,9 +1607,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
-        "totalSourceCount": 6,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
+        "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -1612,13 +1626,6 @@
           "price": 11.85,
           "date": "2026-12-16",
           "time": "13:30:01",
-          "aligned": true
-        },
-        "google": {
-          "name": "Google Finance",
-          "price": 11.85,
-          "date": "2026-12-16",
-          "time": "14:31:21",
           "aligned": true
         },
         "cnyes": {
@@ -1656,9 +1663,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
-        "totalSourceCount": 6,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
+        "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -1675,13 +1682,6 @@
           "price": 2020.0,
           "date": "2026-12-16",
           "time": "13:30:04",
-          "aligned": true
-        },
-        "google": {
-          "name": "Google Finance",
-          "price": 2020.0,
-          "date": "2026-12-16",
-          "time": "14:33:46",
           "aligned": true
         },
         "cnyes": {
@@ -1719,9 +1719,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
-        "totalSourceCount": 6,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
+        "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -1738,13 +1738,6 @@
           "price": 212.0,
           "date": "2026-12-16",
           "time": "13:30:09",
-          "aligned": true
-        },
-        "google": {
-          "name": "Google Finance",
-          "price": 212.0,
-          "date": "2026-12-16",
-          "time": "14:33:46",
           "aligned": true
         },
         "cnyes": {
@@ -2020,9 +2013,9 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
-        "totalSourceCount": 6,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
+        "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
@@ -2039,13 +2032,6 @@
           "price": 54.6,
           "date": "2026-12-16",
           "time": "13:33:00",
-          "aligned": true
-        },
-        "google": {
-          "name": "Google Finance",
-          "price": 54.6,
-          "date": "2026-12-16",
-          "time": "14:33:48",
           "aligned": true
         },
         "cnyes": {
