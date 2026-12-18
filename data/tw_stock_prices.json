@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-18T15:01:39+08:00",
-  "generatedAtDisplay": "2026-12-18 15:01:39 (UTC+8)",
+  "generatedAt": "2026-12-18T17:53:11+08:00",
+  "generatedAtDisplay": "2026-12-18 17:53:11 (UTC+8)",
   "marketStatus": "closed",
   "marketStatusLabel": "已收盤（三方以上收盤價校對驗證）",
-  "elapsedSeconds": 13.01,
+  "elapsedSeconds": 23.77,
   "sourceList": [
     "TWSE MIS (台灣證券交易所)",
     "Yahoo Finance",
@@ -24,7 +24,7 @@
   "summary": {
     "featuredCount": 36,
     "multiSourceVerifiedCount": 36,
-    "catalogCount": 2381
+    "catalogCount": 2379
   },
   "quotes": {
     "0050": {
@@ -39,8 +39,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -69,10 +69,10 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 89.95,
-          "date": "2026-12-17",
+          "price": 90.0,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
@@ -375,8 +375,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -405,10 +405,10 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 153.95,
-          "date": "2026-12-17",
+          "price": 160.5,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
@@ -487,8 +487,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -517,10 +517,10 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 73.2,
-          "date": "2026-12-17",
+          "price": 74.8,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
@@ -599,8 +599,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -629,10 +629,10 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 45.31,
-          "date": "2026-12-17",
+          "price": 44.97,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
@@ -879,8 +879,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -909,10 +909,10 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 76.55,
-          "date": "2026-12-17",
+          "price": 76.7,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
@@ -935,8 +935,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -965,10 +965,10 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 75.0,
-          "date": "2026-12-17",
+          "price": 75.15,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
@@ -1159,8 +1159,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1189,10 +1189,10 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 27.58,
-          "date": "2026-12-17",
+          "price": 27.61,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
@@ -1383,8 +1383,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 5方收盤校對一致",
+        "alignedSourceCount": 5,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1413,17 +1413,17 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 26.56,
-          "date": "2026-12-17",
+          "price": 26.5,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 26.56,
-          "date": "2026-12-17",
+          "price": 26.5,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1439,8 +1439,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 5方收盤校對一致",
+        "alignedSourceCount": 5,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1469,17 +1469,17 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 27.59,
-          "date": "2026-12-17",
+          "price": 27.5,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 27.59,
-          "date": "2026-12-17",
+          "price": 27.5,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1495,8 +1495,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 5方收盤校對一致",
+        "alignedSourceCount": 5,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1525,17 +1525,17 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 14.22,
-          "date": "2026-12-17",
+          "price": 14.28,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 14.22,
-          "date": "2026-12-17",
+          "price": 14.28,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1775,8 +1775,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1805,10 +1805,10 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 1035.0,
-          "date": "2026-12-17",
+          "price": 1050.0,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
@@ -1831,8 +1831,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1861,10 +1861,10 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 130.5,
-          "date": "2026-12-17",
+          "price": 128.5,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
@@ -1887,8 +1887,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1917,10 +1917,10 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 94.5,
-          "date": "2026-12-17",
+          "price": 94.2,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
@@ -1943,8 +1943,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1973,10 +1973,10 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 54.6,
-          "date": "2026-12-17",
+          "price": 52.8,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
@@ -1999,8 +1999,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 3方收盤校對一致",
-        "alignedSourceCount": 3,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -2029,10 +2029,10 @@
         },
         "finmind": {
           "name": "FinMind",
-          "price": 171.0,
-          "date": "2026-12-17",
+          "price": 172.5,
+          "date": "2026-12-18",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
