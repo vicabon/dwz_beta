@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-23T15:43:07+08:00",
-  "generatedAtDisplay": "2026-12-23 15:43:07 (UTC+8)",
+  "generatedAt": "2026-12-23T18:32:52+08:00",
+  "generatedAtDisplay": "2026-12-23 18:32:52 (UTC+8)",
   "marketStatus": "closed",
   "marketStatusLabel": "已收盤（三方以上收盤價校對驗證）",
-  "elapsedSeconds": 9.0,
+  "elapsedSeconds": 11.63,
   "sourceList": [
     "TWSE MIS (台灣證券交易所)",
     "Yahoo Finance",
@@ -1383,8 +1383,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 4方收盤校對一致",
-        "alignedSourceCount": 4,
+        "label": "✓ 5方收盤校對一致",
+        "alignedSourceCount": 5,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1420,10 +1420,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 26.35,
-          "date": "2026-12-22",
+          "price": 26.27,
+          "date": "2026-12-23",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1439,8 +1439,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 4方收盤校對一致",
-        "alignedSourceCount": 4,
+        "label": "✓ 5方收盤校對一致",
+        "alignedSourceCount": 5,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1476,10 +1476,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 27.34,
-          "date": "2026-12-22",
+          "price": 27.29,
+          "date": "2026-12-23",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
@@ -1495,8 +1495,8 @@
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 4方收盤校對一致",
-        "alignedSourceCount": 4,
+        "label": "✓ 5方收盤校對一致",
+        "alignedSourceCount": 5,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1532,10 +1532,10 @@
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 14.31,
-          "date": "2026-12-22",
+          "price": 14.25,
+          "date": "2026-12-23",
           "time": "13:30:00",
-          "aligned": false
+          "aligned": true
         }
       }
     },
