@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-26T01:16:49+08:00",
-  "generatedAtDisplay": "2026-12-26 01:16:49 (UTC+8)",
+  "generatedAt": "2026-12-28T16:42:36+08:00",
+  "generatedAtDisplay": "2026-12-28 16:42:36 (UTC+8)",
   "marketStatus": "closed",
   "marketStatusLabel": "已收盤（三方以上收盤價校對驗證）",
-  "elapsedSeconds": 29.95,
+  "elapsedSeconds": 53.55,
   "sourceList": [
     "TWSE MIS (台灣證券交易所)",
     "Yahoo Finance",
@@ -24,23 +24,23 @@
   "summary": {
     "featuredCount": 36,
     "multiSourceVerifiedCount": 36,
-    "catalogCount": 2367
+    "catalogCount": 2374
   },
   "quotes": {
     "0050": {
       "ticker": "0050",
       "name": "元大台灣50",
       "market": "TSE",
-      "price": 89.25,
-      "prevClose": 87.05,
-      "changePct": 2.53,
+      "price": 88.85,
+      "prevClose": 89.25,
+      "changePct": -0.45,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -48,29 +48,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 89.25,
-          "date": "2026-12-24",
+          "price": 88.85,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 89.25,
-          "date": "2026-12-24",
+          "price": 88.85,
+          "date": "2026-12-28",
           "time": "13:30:01",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 89.25,
-          "date": "2026-12-24",
+          "price": 88.85,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 89.25,
-          "date": "2026-12-24",
+          "price": 88.85,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -79,7 +79,7 @@
           "price": 89.25,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -87,16 +87,16 @@
       "ticker": "006208",
       "name": "富邦台50",
       "market": "TSE",
-      "price": 200.95,
-      "prevClose": 196.15,
-      "changePct": 2.45,
+      "price": 199.9,
+      "prevClose": 200.95,
+      "changePct": -0.52,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -104,29 +104,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 200.95,
-          "date": "2026-12-24",
+          "price": 199.9,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 200.95,
-          "date": "2026-12-24",
-          "time": "13:30:03",
+          "price": 199.9,
+          "date": "2026-12-28",
+          "time": "13:30:04",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 200.95,
-          "date": "2026-12-24",
+          "price": 199.9,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 200.95,
-          "date": "2026-12-24",
+          "price": 199.9,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -135,7 +135,7 @@
           "price": 200.95,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -143,16 +143,16 @@
       "ticker": "00662",
       "name": "富邦NASDAQ",
       "market": "TSE",
-      "price": 23.68,
-      "prevClose": 23.29,
-      "changePct": 1.67,
+      "price": 23.6,
+      "prevClose": 23.68,
+      "changePct": -0.34,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -160,29 +160,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 23.68,
-          "date": "2026-12-24",
+          "price": 23.6,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 23.68,
-          "date": "2026-12-24",
-          "time": "13:30:13",
+          "price": 23.6,
+          "date": "2026-12-28",
+          "time": "13:30:18",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 23.68,
-          "date": "2026-12-24",
+          "price": 23.6,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 23.68,
-          "date": "2026-12-24",
+          "price": 23.6,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -191,7 +191,7 @@
           "price": 23.68,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -199,16 +199,16 @@
       "ticker": "00631L",
       "name": "元大台灣50正2",
       "market": "TSE",
-      "price": 23.46,
-      "prevClose": 22.3,
-      "changePct": 5.2,
+      "price": 23.16,
+      "prevClose": 23.46,
+      "changePct": -1.28,
       "beta": 2.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -216,29 +216,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 23.46,
-          "date": "2026-12-24",
+          "price": 23.16,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 23.46,
-          "date": "2026-12-24",
-          "time": "13:30:01",
+          "price": 23.16,
+          "date": "2026-12-28",
+          "time": "13:30:00",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 23.46,
-          "date": "2026-12-24",
+          "price": 23.16,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 23.46,
-          "date": "2026-12-24",
+          "price": 23.16,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -247,7 +247,7 @@
           "price": 23.46,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -255,16 +255,16 @@
       "ticker": "00685L",
       "name": "群益臺灣加權正2",
       "market": "TSE",
-      "price": 7.53,
-      "prevClose": 7.19,
-      "changePct": 4.73,
+      "price": 7.42,
+      "prevClose": 7.53,
+      "changePct": -1.46,
       "beta": 2.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -272,29 +272,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 7.53,
-          "date": "2026-12-24",
+          "price": 7.42,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 7.53,
-          "date": "2026-12-24",
+          "price": 7.42,
+          "date": "2026-12-28",
           "time": "13:30:01",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 7.53,
-          "date": "2026-12-24",
+          "price": 7.42,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 7.53,
-          "date": "2026-12-24",
+          "price": 7.42,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -303,7 +303,7 @@
           "price": 7.53,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -311,16 +311,16 @@
       "ticker": "00675L",
       "name": "富邦臺灣加權正2",
       "market": "TSE",
-      "price": 196.0,
-      "prevClose": 186.95,
-      "changePct": 4.84,
+      "price": 192.6,
+      "prevClose": 196.0,
+      "changePct": -1.73,
       "beta": 2.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -328,29 +328,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 196.0,
-          "date": "2026-12-24",
+          "price": 192.6,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 196.0,
-          "date": "2026-12-24",
-          "time": "13:30:01",
+          "price": 192.6,
+          "date": "2026-12-28",
+          "time": "13:30:00",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 196.0,
-          "date": "2026-12-24",
+          "price": 192.6,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 196.0,
-          "date": "2026-12-24",
+          "price": 192.6,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -359,7 +359,7 @@
           "price": 196.0,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -367,16 +367,16 @@
       "ticker": "00670L",
       "name": "富邦NASDAQ正2",
       "market": "TSE",
-      "price": 169.9,
-      "prevClose": 163.6,
-      "changePct": 3.85,
+      "price": 168.15,
+      "prevClose": 169.9,
+      "changePct": -1.03,
       "beta": 2.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -384,29 +384,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 169.9,
-          "date": "2026-12-24",
+          "price": 168.15,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 169.9,
-          "date": "2026-12-24",
-          "time": "13:30:09",
+          "price": 168.15,
+          "date": "2026-12-28",
+          "time": "13:30:11",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 169.9,
-          "date": "2026-12-24",
+          "price": 168.15,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 169.9,
-          "date": "2026-12-24",
+          "price": 168.15,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -415,7 +415,7 @@
           "price": 169.9,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -423,16 +423,16 @@
       "ticker": "00663L",
       "name": "國泰臺灣加權正2",
       "market": "TSE",
-      "price": 65.3,
-      "prevClose": 62.25,
-      "changePct": 4.9,
+      "price": 64.3,
+      "prevClose": 65.3,
+      "changePct": -1.53,
       "beta": 2.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -440,29 +440,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 65.3,
-          "date": "2026-12-24",
+          "price": 64.3,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 65.3,
-          "date": "2026-12-24",
+          "price": 64.3,
+          "date": "2026-12-28",
           "time": "13:30:01",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 65.3,
-          "date": "2026-12-24",
+          "price": 64.3,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 65.3,
-          "date": "2026-12-24",
+          "price": 64.3,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -471,7 +471,7 @@
           "price": 65.3,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -479,16 +479,16 @@
       "ticker": "00646",
       "name": "元大S&P500",
       "market": "TSE",
-      "price": 77.1,
-      "prevClose": 76.25,
-      "changePct": 1.11,
+      "price": 77.15,
+      "prevClose": 77.1,
+      "changePct": 0.06,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -496,29 +496,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 77.1,
-          "date": "2026-12-24",
+          "price": 77.15,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 77.1,
-          "date": "2026-12-24",
-          "time": "13:30:03",
+          "price": 77.15,
+          "date": "2026-12-28",
+          "time": "13:30:15",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 77.1,
-          "date": "2026-12-24",
+          "price": 77.15,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 77.1,
-          "date": "2026-12-24",
+          "price": 77.15,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -527,7 +527,7 @@
           "price": 77.1,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -535,16 +535,16 @@
       "ticker": "00757",
       "name": "統一FANG+",
       "market": "TSE",
-      "price": 138.85,
-      "prevClose": 136.7,
-      "changePct": 1.57,
+      "price": 138.55,
+      "prevClose": 138.85,
+      "changePct": -0.22,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -552,29 +552,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 138.85,
-          "date": "2026-12-24",
+          "price": 138.55,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 138.85,
-          "date": "2026-12-24",
-          "time": "13:30:26",
+          "price": 138.55,
+          "date": "2026-12-28",
+          "time": "13:30:39",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 138.85,
-          "date": "2026-12-24",
+          "price": 138.55,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 138.85,
-          "date": "2026-12-24",
+          "price": 138.55,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -583,7 +583,7 @@
           "price": 138.85,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -591,16 +591,16 @@
       "ticker": "0056",
       "name": "元大高股息",
       "market": "TSE",
-      "price": 44.76,
-      "prevClose": 44.32,
-      "changePct": 0.99,
+      "price": 44.66,
+      "prevClose": 44.76,
+      "changePct": -0.22,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -608,29 +608,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 44.76,
-          "date": "2026-12-24",
+          "price": 44.66,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 44.76,
-          "date": "2026-12-24",
-          "time": "13:30:05",
+          "price": 44.66,
+          "date": "2026-12-28",
+          "time": "13:30:06",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 44.76,
-          "date": "2026-12-24",
+          "price": 44.66,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 44.76,
-          "date": "2026-12-24",
+          "price": 44.66,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -639,7 +639,7 @@
           "price": 44.76,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -647,16 +647,16 @@
       "ticker": "00878",
       "name": "國泰永續高股息",
       "market": "TSE",
-      "price": 27.71,
-      "prevClose": 27.45,
-      "changePct": 0.95,
+      "price": 27.62,
+      "prevClose": 27.71,
+      "changePct": -0.32,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -664,29 +664,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 27.71,
-          "date": "2026-12-24",
+          "price": 27.62,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 27.71,
-          "date": "2026-12-24",
-          "time": "13:30:02",
+          "price": 27.62,
+          "date": "2026-12-28",
+          "time": "13:30:03",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 27.71,
-          "date": "2026-12-24",
+          "price": 27.62,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 27.71,
-          "date": "2026-12-24",
+          "price": 27.62,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -695,7 +695,7 @@
           "price": 27.71,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -703,16 +703,16 @@
       "ticker": "00919",
       "name": "群益台灣精選高息",
       "market": "TSE",
-      "price": 26.16,
-      "prevClose": 25.87,
-      "changePct": 1.12,
+      "price": 25.97,
+      "prevClose": 26.16,
+      "changePct": -0.73,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -720,29 +720,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 26.16,
-          "date": "2026-12-24",
+          "price": 25.97,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 26.16,
-          "date": "2026-12-24",
+          "price": 25.97,
+          "date": "2026-12-28",
           "time": "13:30:04",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 26.16,
-          "date": "2026-12-24",
+          "price": 25.97,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 26.16,
-          "date": "2026-12-24",
+          "price": 25.97,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -751,7 +751,7 @@
           "price": 26.16,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -759,16 +759,16 @@
       "ticker": "00713",
       "name": "元大台灣高息低波",
       "market": "TSE",
-      "price": 57.8,
-      "prevClose": 57.5,
-      "changePct": 0.52,
+      "price": 57.45,
+      "prevClose": 57.8,
+      "changePct": -0.61,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -776,29 +776,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 57.8,
-          "date": "2026-12-24",
+          "price": 57.45,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 57.8,
-          "date": "2026-12-24",
-          "time": "13:30:35",
+          "price": 57.45,
+          "date": "2026-12-28",
+          "time": "13:30:13",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 57.8,
-          "date": "2026-12-24",
+          "price": 57.45,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 57.8,
-          "date": "2026-12-24",
+          "price": 57.45,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -807,7 +807,7 @@
           "price": 57.8,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -815,16 +815,16 @@
       "ticker": "00929",
       "name": "復華台灣科技優息",
       "market": "TSE",
-      "price": 23.08,
-      "prevClose": 22.89,
-      "changePct": 0.83,
+      "price": 22.94,
+      "prevClose": 23.08,
+      "changePct": -0.61,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -832,29 +832,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 23.08,
-          "date": "2026-12-24",
+          "price": 22.94,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 23.08,
-          "date": "2026-12-24",
+          "price": 22.94,
+          "date": "2026-12-28",
           "time": "13:30:07",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 23.08,
-          "date": "2026-12-24",
+          "price": 22.94,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 23.08,
-          "date": "2026-12-24",
+          "price": 22.94,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -863,7 +863,7 @@
           "price": 23.08,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -871,16 +871,16 @@
       "ticker": "00692",
       "name": "富邦公司治理",
       "market": "TSE",
-      "price": 75.8,
-      "prevClose": 74.15,
-      "changePct": 2.23,
+      "price": 75.5,
+      "prevClose": 75.8,
+      "changePct": -0.4,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -888,29 +888,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 75.8,
-          "date": "2026-12-24",
+          "price": 75.5,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 75.8,
-          "date": "2026-12-24",
-          "time": "13:30:19",
+          "price": 75.5,
+          "date": "2026-12-28",
+          "time": "13:30:18",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 75.8,
-          "date": "2026-12-24",
+          "price": 75.5,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 75.8,
-          "date": "2026-12-24",
+          "price": 75.5,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -919,7 +919,7 @@
           "price": 75.8,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -927,46 +927,46 @@
       "ticker": "00850",
       "name": "元大臺灣ESG永續",
       "market": "TSE",
-      "price": 73.65,
-      "prevClose": 72.4,
-      "changePct": 1.73,
+      "price": 73.5,
+      "prevClose": 73.65,
+      "changePct": -0.2,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
-      "selectedSource": "多方收盤校對中位數",
+      "tradeDate": "2026-12-28",
+      "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
-        "status": "divergent",
-        "label": "⚠ 5方價差 1.70%",
-        "alignedSourceCount": 5,
+        "status": "verified",
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
-        "spreadPct": 1.6972,
+        "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 72.4,
-          "date": "2026-12-24",
+          "price": 73.5,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 73.65,
-          "date": "2026-12-24",
-          "time": "13:23:49",
+          "price": 73.5,
+          "date": "2026-12-28",
+          "time": "13:30:30",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 73.65,
-          "date": "2026-12-24",
-          "time": "13:23:49",
+          "price": 73.5,
+          "date": "2026-12-28",
+          "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 73.65,
-          "date": "2026-12-24",
+          "price": 73.5,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -975,7 +975,7 @@
           "price": 73.65,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -983,16 +983,16 @@
       "ticker": "00881",
       "name": "國泰台灣科技龍頭",
       "market": "TSE",
-      "price": 37.19,
-      "prevClose": 36.29,
-      "changePct": 2.48,
+      "price": 37.12,
+      "prevClose": 37.19,
+      "changePct": -0.19,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1000,29 +1000,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 37.19,
-          "date": "2026-12-24",
+          "price": 37.12,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 37.19,
-          "date": "2026-12-24",
-          "time": "13:30:02",
+          "price": 37.12,
+          "date": "2026-12-28",
+          "time": "13:30:03",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 37.19,
-          "date": "2026-12-24",
+          "price": 37.12,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 37.19,
-          "date": "2026-12-24",
+          "price": 37.12,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1031,7 +1031,7 @@
           "price": 37.19,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1039,16 +1039,16 @@
       "ticker": "00922",
       "name": "國泰台灣領袖50",
       "market": "TSE",
-      "price": 32.26,
-      "prevClose": 31.63,
-      "changePct": 1.99,
+      "price": 32.21,
+      "prevClose": 32.26,
+      "changePct": -0.15,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1056,29 +1056,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 32.26,
-          "date": "2026-12-24",
+          "price": 32.21,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 32.26,
-          "date": "2026-12-24",
-          "time": "13:30:06",
+          "price": 32.21,
+          "date": "2026-12-28",
+          "time": "13:30:07",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 32.26,
-          "date": "2026-12-24",
+          "price": 32.21,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 32.26,
-          "date": "2026-12-24",
+          "price": 32.21,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1087,7 +1087,7 @@
           "price": 32.26,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1095,16 +1095,16 @@
       "ticker": "00923",
       "name": "群益台ESG低碳50",
       "market": "TSE",
-      "price": 31.99,
-      "prevClose": 31.3,
-      "changePct": 2.2,
+      "price": 31.83,
+      "prevClose": 31.99,
+      "changePct": -0.5,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1112,29 +1112,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 31.99,
-          "date": "2026-12-24",
+          "price": 31.83,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 31.99,
-          "date": "2026-12-24",
-          "time": "13:30:05",
+          "price": 31.83,
+          "date": "2026-12-28",
+          "time": "13:30:03",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 31.99,
-          "date": "2026-12-24",
+          "price": 31.83,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 31.99,
-          "date": "2026-12-24",
+          "price": 31.83,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1143,7 +1143,7 @@
           "price": 31.99,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1151,46 +1151,46 @@
       "ticker": "00915",
       "name": "凱基優選高股息30",
       "market": "TSE",
-      "price": 27.9,
-      "prevClose": 27.66,
-      "changePct": 0.87,
+      "price": 27.74,
+      "prevClose": 27.9,
+      "changePct": -0.57,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
-      "selectedSource": "多方收盤校對中位數",
+      "tradeDate": "2026-12-28",
+      "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
-        "status": "divergent",
-        "label": "⚠ 5方價差 0.86%",
-        "alignedSourceCount": 5,
+        "status": "verified",
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
-        "spreadPct": 0.8602,
+        "spreadPct": 0.0,
         "tolerancePct": 0.5
       },
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 27.66,
-          "date": "2026-12-24",
+          "price": 27.74,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 27.9,
-          "date": "2026-12-24",
-          "time": "13:23:49",
+          "price": 27.74,
+          "date": "2026-12-28",
+          "time": "13:30:08",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 27.9,
-          "date": "2026-12-24",
-          "time": "13:23:49",
+          "price": 27.74,
+          "date": "2026-12-28",
+          "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 27.9,
-          "date": "2026-12-24",
+          "price": 27.74,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1199,7 +1199,7 @@
           "price": 27.9,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1207,16 +1207,16 @@
       "ticker": "00918",
       "name": "大華優利高填息30",
       "market": "TSE",
-      "price": 27.71,
-      "prevClose": 27.43,
-      "changePct": 1.02,
+      "price": 27.64,
+      "prevClose": 27.71,
+      "changePct": -0.25,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1224,29 +1224,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 27.71,
-          "date": "2026-12-24",
+          "price": 27.64,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 27.71,
-          "date": "2026-12-24",
-          "time": "13:30:08",
+          "price": 27.64,
+          "date": "2026-12-28",
+          "time": "13:30:09",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 27.71,
-          "date": "2026-12-24",
+          "price": 27.64,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 27.71,
-          "date": "2026-12-24",
+          "price": 27.64,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1255,7 +1255,7 @@
           "price": 27.71,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1263,16 +1263,16 @@
       "ticker": "00940",
       "name": "元大台灣價值高息",
       "market": "TSE",
-      "price": 11.4,
-      "prevClose": 11.3,
-      "changePct": 0.88,
+      "price": 11.35,
+      "prevClose": 11.4,
+      "changePct": -0.44,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1280,29 +1280,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 11.4,
-          "date": "2026-12-24",
+          "price": 11.35,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 11.4,
-          "date": "2026-12-24",
+          "price": 11.35,
+          "date": "2026-12-28",
           "time": "13:30:21",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 11.4,
-          "date": "2026-12-24",
+          "price": 11.35,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 11.4,
-          "date": "2026-12-24",
+          "price": 11.35,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1311,7 +1311,7 @@
           "price": 11.4,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1319,16 +1319,16 @@
       "ticker": "00733",
       "name": "富邦臺灣中小",
       "market": "TSE",
-      "price": 50.6,
-      "prevClose": 49.46,
-      "changePct": 2.3,
+      "price": 50.2,
+      "prevClose": 50.6,
+      "changePct": -0.79,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1336,29 +1336,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 50.6,
-          "date": "2026-12-24",
+          "price": 50.2,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 50.6,
-          "date": "2026-12-24",
-          "time": "13:30:07",
+          "price": 50.2,
+          "date": "2026-12-28",
+          "time": "13:30:04",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 50.6,
-          "date": "2026-12-24",
+          "price": 50.2,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 50.6,
-          "date": "2026-12-24",
+          "price": 50.2,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1367,7 +1367,7 @@
           "price": 50.6,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1375,11 +1375,11 @@
       "ticker": "00679B",
       "name": "元大美債20年",
       "market": "OTC",
-      "price": 26.29,
-      "prevClose": 26.27,
-      "changePct": 0.08,
+      "price": 26.25,
+      "prevClose": 26.29,
+      "changePct": -0.15,
       "beta": 0.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
@@ -1392,36 +1392,36 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 26.29,
-          "date": "2026-12-24",
+          "price": 26.25,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 26.29,
-          "date": "2026-12-24",
+          "price": 26.25,
+          "date": "2026-12-28",
           "time": "13:30:01",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 26.29,
-          "date": "2026-12-24",
+          "price": 26.25,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 26.29,
-          "date": "2026-12-24",
+          "price": 26.25,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 26.29,
-          "date": "2026-12-24",
+          "price": 26.25,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         }
@@ -1431,11 +1431,11 @@
       "ticker": "00687B",
       "name": "國泰20年美債",
       "market": "OTC",
-      "price": 27.27,
-      "prevClose": 27.29,
-      "changePct": -0.07,
+      "price": 27.23,
+      "prevClose": 27.27,
+      "changePct": -0.15,
       "beta": 0.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
@@ -1448,36 +1448,36 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 27.27,
-          "date": "2026-12-24",
+          "price": 27.23,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 27.27,
-          "date": "2026-12-24",
+          "price": 27.23,
+          "date": "2026-12-28",
           "time": "13:30:01",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 27.27,
-          "date": "2026-12-24",
+          "price": 27.23,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 27.27,
-          "date": "2026-12-24",
+          "price": 27.23,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
-          "price": 27.27,
-          "date": "2026-12-24",
+          "price": 27.23,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         }
@@ -1488,10 +1488,10 @@
       "name": "群益ESG投等債20+",
       "market": "OTC",
       "price": 14.27,
-      "prevClose": 14.25,
-      "changePct": 0.14,
+      "prevClose": 14.27,
+      "changePct": 0.0,
       "beta": 0.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
@@ -1505,35 +1505,35 @@
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
           "price": 14.27,
-          "date": "2026-12-24",
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
           "price": 14.27,
-          "date": "2026-12-24",
-          "time": "13:30:25",
+          "date": "2026-12-28",
+          "time": "13:30:26",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
           "price": 14.27,
-          "date": "2026-12-24",
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
           "price": 14.27,
-          "date": "2026-12-24",
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "twse_openapi": {
           "name": "TWSE/TPEx 官方盤後OpenAPI",
           "price": 14.27,
-          "date": "2026-12-24",
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         }
@@ -1543,16 +1543,16 @@
       "ticker": "00632R",
       "name": "元大台灣50反1",
       "market": "TSE",
-      "price": 11.39,
-      "prevClose": 11.7,
-      "changePct": -2.65,
+      "price": 11.48,
+      "prevClose": 11.39,
+      "changePct": 0.79,
       "beta": -1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1560,29 +1560,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 11.39,
-          "date": "2026-12-24",
+          "price": 11.48,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 11.39,
-          "date": "2026-12-24",
-          "time": "13:30:02",
+          "price": 11.48,
+          "date": "2026-12-28",
+          "time": "13:30:01",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 11.39,
-          "date": "2026-12-24",
+          "price": 11.48,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 11.39,
-          "date": "2026-12-24",
+          "price": 11.48,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1591,7 +1591,7 @@
           "price": 11.39,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1600,15 +1600,15 @@
       "name": "台積電",
       "market": "TSE",
       "price": 2120.0,
-      "prevClose": 2065.0,
-      "changePct": 2.66,
+      "prevClose": 2120.0,
+      "changePct": 0.0,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1617,28 +1617,28 @@
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
           "price": 2120.0,
-          "date": "2026-12-24",
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
           "price": 2120.0,
-          "date": "2026-12-24",
-          "time": "13:30:06",
+          "date": "2026-12-28",
+          "time": "13:30:07",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
           "price": 2120.0,
-          "date": "2026-12-24",
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
           "price": 2120.0,
-          "date": "2026-12-24",
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1647,7 +1647,7 @@
           "price": 2120.0,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1655,16 +1655,16 @@
       "ticker": "2317",
       "name": "鴻海",
       "market": "TSE",
-      "price": 225.0,
-      "prevClose": 219.5,
-      "changePct": 2.51,
+      "price": 223.0,
+      "prevClose": 225.0,
+      "changePct": -0.89,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1672,29 +1672,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 225.0,
-          "date": "2026-12-24",
+          "price": 223.0,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 225.0,
-          "date": "2026-12-24",
-          "time": "13:30:09",
+          "price": 223.0,
+          "date": "2026-12-28",
+          "time": "13:30:06",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 225.0,
-          "date": "2026-12-24",
+          "price": 223.0,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 225.0,
-          "date": "2026-12-24",
+          "price": 223.0,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1703,7 +1703,7 @@
           "price": 225.0,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1711,16 +1711,16 @@
       "ticker": "2454",
       "name": "聯發科",
       "market": "TSE",
-      "price": 3515.0,
-      "prevClose": 3510.0,
-      "changePct": 0.14,
+      "price": 3475.0,
+      "prevClose": 3515.0,
+      "changePct": -1.14,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1728,29 +1728,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 3515.0,
-          "date": "2026-12-24",
+          "price": 3475.0,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 3515.0,
-          "date": "2026-12-24",
-          "time": "13:30:03",
+          "price": 3475.0,
+          "date": "2026-12-28",
+          "time": "13:30:04",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 3515.0,
-          "date": "2026-12-24",
+          "price": 3475.0,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 3515.0,
-          "date": "2026-12-24",
+          "price": 3475.0,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1759,7 +1759,7 @@
           "price": 3515.0,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1767,16 +1767,16 @@
       "ticker": "2308",
       "name": "台達電",
       "market": "TSE",
-      "price": 1035.0,
-      "prevClose": 990.0,
-      "changePct": 4.55,
+      "price": 1045.0,
+      "prevClose": 1035.0,
+      "changePct": 0.97,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1784,29 +1784,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 1035.0,
-          "date": "2026-12-24",
+          "price": 1045.0,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 1035.0,
-          "date": "2026-12-24",
-          "time": "13:30:05",
+          "price": 1045.0,
+          "date": "2026-12-28",
+          "time": "13:30:07",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 1035.0,
-          "date": "2026-12-24",
+          "price": 1045.0,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 1035.0,
-          "date": "2026-12-24",
+          "price": 1045.0,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1815,7 +1815,7 @@
           "price": 1035.0,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1823,16 +1823,16 @@
       "ticker": "2881",
       "name": "富邦金",
       "market": "TSE",
-      "price": 124.5,
-      "prevClose": 125.5,
-      "changePct": -0.8,
+      "price": 122.5,
+      "prevClose": 124.5,
+      "changePct": -1.61,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1840,29 +1840,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 124.5,
-          "date": "2026-12-24",
+          "price": 122.5,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 124.5,
-          "date": "2026-12-24",
-          "time": "13:30:11",
+          "price": 122.5,
+          "date": "2026-12-28",
+          "time": "13:30:08",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 124.5,
-          "date": "2026-12-24",
+          "price": 122.5,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 124.5,
-          "date": "2026-12-24",
+          "price": 122.5,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1871,7 +1871,7 @@
           "price": 124.5,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1879,16 +1879,16 @@
       "ticker": "2882",
       "name": "國泰金",
       "market": "TSE",
-      "price": 95.5,
-      "prevClose": 94.2,
-      "changePct": 1.38,
+      "price": 92.9,
+      "prevClose": 95.5,
+      "changePct": -2.72,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1896,29 +1896,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 95.5,
-          "date": "2026-12-24",
+          "price": 92.9,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 95.5,
-          "date": "2026-12-24",
+          "price": 92.9,
+          "date": "2026-12-28",
           "time": "13:30:11",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 95.5,
-          "date": "2026-12-24",
+          "price": 92.9,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 95.5,
-          "date": "2026-12-24",
+          "price": 92.9,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1927,7 +1927,7 @@
           "price": 95.5,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1935,16 +1935,16 @@
       "ticker": "2891",
       "name": "中信金",
       "market": "TSE",
-      "price": 56.4,
-      "prevClose": 55.2,
-      "changePct": 2.17,
+      "price": 55.7,
+      "prevClose": 56.4,
+      "changePct": -1.24,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -1952,29 +1952,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 56.4,
-          "date": "2026-12-24",
+          "price": 55.7,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 56.4,
-          "date": "2026-12-24",
-          "time": "13:30:04",
+          "price": 55.7,
+          "date": "2026-12-28",
+          "time": "13:30:05",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 56.4,
-          "date": "2026-12-24",
+          "price": 55.7,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 56.4,
-          "date": "2026-12-24",
+          "price": 55.7,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -1983,7 +1983,7 @@
           "price": 56.4,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     },
@@ -1991,16 +1991,16 @@
       "ticker": "2412",
       "name": "中華電",
       "market": "TSE",
-      "price": 170.0,
-      "prevClose": 169.5,
-      "changePct": 0.29,
+      "price": 169.0,
+      "prevClose": 170.0,
+      "changePct": -0.59,
       "beta": 1.0,
-      "tradeDate": "2026-12-24",
+      "tradeDate": "2026-12-28",
       "selectedSource": "多方收盤校對中位數 (TWSE基準)",
       "verification": {
         "status": "verified",
-        "label": "✓ 5方收盤校對一致",
-        "alignedSourceCount": 5,
+        "label": "✓ 4方收盤校對一致",
+        "alignedSourceCount": 4,
         "totalSourceCount": 5,
         "spreadPct": 0.0,
         "tolerancePct": 0.5
@@ -2008,29 +2008,29 @@
       "sources": {
         "twse_mis": {
           "name": "TWSE MIS (台灣證券交易所)",
-          "price": 170.0,
-          "date": "2026-12-24",
+          "price": 169.0,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "yahoo": {
           "name": "Yahoo Finance",
-          "price": 170.0,
-          "date": "2026-12-24",
-          "time": "13:30:34",
+          "price": 169.0,
+          "date": "2026-12-28",
+          "time": "13:30:36",
           "aligned": true
         },
         "cnyes": {
           "name": "鉅亨網 Cnyes",
-          "price": 170.0,
-          "date": "2026-12-24",
+          "price": 169.0,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
         "finmind": {
           "name": "FinMind",
-          "price": 170.0,
-          "date": "2026-12-24",
+          "price": 169.0,
+          "date": "2026-12-28",
           "time": "13:30:00",
           "aligned": true
         },
@@ -2039,7 +2039,7 @@
           "price": 170.0,
           "date": "2026-12-24",
           "time": "13:30:00",
-          "aligned": true
+          "aligned": false
         }
       }
     }
